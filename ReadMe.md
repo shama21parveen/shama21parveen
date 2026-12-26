@@ -6,7 +6,7 @@ I build and deploy end-to-end web apps with React, Node.js, Express and MongoDB.
 
 ## 💫 About Me
 
-- 🔭 **Currently working on:** ShopSense, an AI-powered e-commerce SaaS with a "Customers also bought" recommendation engine
+- 🔭 **Currently working on:** new features for FamilyFolio, such as live mutual fund NAV and password reset
 - 👯 **Looking to collaborate on:** MERN stack projects, AI-powered web apps and open source
 - 🤝 **Looking for help with:** system design, scaling MERN apps and integrating AI/ML into web apps
 - 🌱 **Learning:** Next.js, FastAPI and production-ready AI features (Gemini API, recommendation systems)
